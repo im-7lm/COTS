@@ -18,5 +18,6 @@ typedef double f64;
 #define NOK 0
 #define OK 1
 #define NULL_POINTER 2
+#define BUSY_FUNC 3
 
 #endif

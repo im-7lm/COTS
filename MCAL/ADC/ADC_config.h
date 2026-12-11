@@ -1,19 +1,30 @@
 #ifndef ADC_CONFIG_H
 #define ADC_CONFIG_H
 
-#define ADC_LEFT_ADJUST 0
-#define ADC_RIGHT_ADJUST 1
+#define ADC_u32TIMEOUT 50000
 
+/* Select Reference Voltage:
+   0: AREF
+   1: AVCC
+   3: Internal 2.56V
+*/
+#define ADC_REF_VOLTAGE ADC_AVCC
+
+/* Select ADC Adjustment:
+   ADC_LEFT_ADJUST
+   ADC_RIGHT_ADJUST
+*/
 #define ADC_ADJUSTMENT ADC_LEFT_ADJUST
 
-#define ADC_PRESCALER_2 0
-#define ADC_PRESCALER_4 2
-#define ADC_PRESCALER_8 3
-#define ADC_PRESCALER_16 4
-#define ADC_PRESCALER_32 5
-#define ADC_PRESCALER_64 6
-#define ADC_PRESCALER_128 7
-
+/* Select ADC Prescaler:
+   ADC_PRESCALER_2
+   ADC_PRESCALER_4
+   ADC_PRESCALER_8
+   ADC_PRESCALER_16
+   ADC_PRESCALER_32
+   ADC_PRESCALER_64
+   ADC_PRESCALER_128
+*/
 #define ADC_PRESCALER ADC_PRESCALER_128
 
 #endif

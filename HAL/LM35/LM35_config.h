@@ -1,0 +1,8 @@
+#ifndef LM35_CONFIG_H
+#define LM35_CONFIG_H
+
+#define LM35_ADC_CHANNEL ADC_CHANNEL_0
+
+#define LM35_ADC_REF_MV 5000UL
+
+#endif
